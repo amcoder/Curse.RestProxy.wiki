@@ -20,18 +20,18 @@ The feed contains a timestamp as part of the json. This timestamp can be used to
 
 ## Minecraft URLs
 
-Full Add On List:
+Complete Feed:
 
     http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2
 
-Full Add On Timestamp:
+Complete Feed Timestamp:
 
     http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2.txt
 
-Hourly Add On Update:
+Hourly Feed:
 
     http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2
 
-Hourly Add On Update Timestamp:
+Hourly Feed Timestamp:
 
     http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2.txt
