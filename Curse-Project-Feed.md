@@ -1,14 +1,14 @@
 # Project Feed
 
-The project feed is a set of bzip2-compressed json files that contains all of the projects for an add on.
+The project feed is a set of bzip2-compressed json files that contains all of the add ons for a game.
 
-- Base URL: `http://clientupdate-v6.cursecdn.com/feed/addons/:addon_id/v10/`
+- Base URL: `http://clientupdate-v6.cursecdn.com/feed/addons/:game_id/v10/`
 - Complete Feed: `complete.json.bz2`
 - Hourly Feed: `hourly.json.bz2`
 
-For example, to get a list of all minecraft projects, use `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2`. This will contain all mods, modpacks, maps, and resource packs hosted by Curse.
+For example, to get a list of all minecraft add ons, use `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2`. This will contain all mods, modpacks, maps, and resource packs hosted by Curse.
 
-The Minecraft add on id is 432.
+The Minecraft game id is 432.
 
 ## Timestamp
 
@@ -16,7 +16,7 @@ The feed contains a timestamp as part of the json. This timestamp can be used to
 
 ## Minecraft URLs
 
-- Project List: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2`
-- Project Timestamp: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2.txt`
-- Hourly Update: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2`
-- Hourly Update Timestamp: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2.txt`
+- Full Add On List: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2`
+- Full Add On Timestamp: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2.txt`
+- Hourly Add On Update: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2`
+- Hourly Add On Update Timestamp: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2.txt`
