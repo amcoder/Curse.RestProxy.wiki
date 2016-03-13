@@ -16,7 +16,7 @@ The feed contains a timestamp as part of the json. This timestamp can be used to
 
 ## Minecraft URLs
 
--Project List: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2`
--Project Timestamp: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2.txt`
--Hourly Update: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2`
--Hourly Update Timestamp: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2.txt`
+- Project List: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2`
+- Project Timestamp: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/complete.json.bz2.txt`
+- Hourly Update: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2`
+- Hourly Update Timestamp: `http://clientupdate-v6.cursecdn.com/feed/addons/432/v10/hourly.json.bz2.txt`
